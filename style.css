@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 100px;
+}
+
+header .header-left {
+    display: flex;
+    flex-direction: row;
+    width: 40%;
+    flex-wrap: wrap; /* Important pour que row-gap fonctionne */
+    gap: 20px; 
+    
+}
+
+
+header .header-left .logo{
+    display: flex;
+    /* width: 50%; */
+    align-items: center;
+}
+
+header .header-left .logo img {
+    object-fit: cover;
+    height: 60%;
+    width: auto;}
+
+header .header-left .logo p {
+    font-size:20px;
+    font-weight: 500;
+}
+
+header .header-left ul{
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: space-between;
+    list-style-type: none;
+    color: rgb(80, 80, 80);
+}
+
+header .header-right{
+       width: 18%;
+}
+
+
+header .header-right ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style-type: none;
+    font-weight: 500;
+}
+
+header .header-right ul .btn{
+    width: 120px;
+    height: 30px;
+    background: rgb(227, 227, 227);
+    border: 0px;
+    font-weight: 500;
+}
+
+.header{
+    padding: 15px 100px;
+    display: flex;
+    align-items:flex-start;
+    justify-content: space-between;
+
+}
+
+.header .for-right{
+   width: 80%;
+}
+
+.header .for-right img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.header .for-left{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+    gap: 40px;
+}
+
+.header .for-left .top{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.header .for-left .top h1{
+    font-size: 50px;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 1.2;
+}
+
+.header .for-left .top p{
+    color: rgb(96, 95, 95);
+}
+
+.header .for-left .btn{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.header .for-left .btn .btn-left{
+    background-color: black;
+    color: aliceblue;
+    width: 150px;
+    height: 50px;
+}
+
+.header .for-left .btn .btn-right{
+    background-color: rgb(236, 236, 236);
+    width: 150px;
+    height: 50px;
+    border:0px;
+    font-weight: 500;
+}
